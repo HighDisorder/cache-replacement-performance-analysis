@@ -19,6 +19,3 @@ At 16 blocks on the mixed trace, FIFO/LRU/OPT hit rates are 71.98%, 81.56%, and 
 
 ## Assumptions
 10,000 accesses per trace; capacities 2, 4, 8, 16 blocks; seed 462; lookup 1 cycle and additional miss penalty 100 cycles. No pipeline, writes, energy or real DRAM capacity model.
-
-## Documentation
-See `docs/Final_Report.pdf` and `docs/Final_Presentation.pptx`.
